@@ -17,7 +17,6 @@ my Final Project on Unreal Engine
 ## Controls
 - **W / A / S / D** — Move character
 - **Space** — Jump
-- **Shift** — Sprint / speed movement
 - **Esc** — Pause / exit or level complete navigation
 - **K** — Debug shortcut to defeat the boss quickly
 
